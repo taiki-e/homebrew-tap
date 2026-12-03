@@ -4,25 +4,25 @@
 class CargoLlvmCov < Formula
   desc "Cargo subcommand for LLVM source-based code coverage (-C instrument-coverage)"
   homepage "https://github.com/taiki-e/cargo-llvm-cov"
-  # version "0.9.2"
+  # version "0.9.3"
   license any_of: ["Apache-2.0", "MIT"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.2/cargo-llvm-cov-aarch64-apple-darwin.tar.gz"
-      sha256 "5cd0bf7da3ccedd8cfbd7bf4eaad9083d3f1d47e6633e0c5fab2aeae3d1b2d2e"
+      url "https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.3/cargo-llvm-cov-aarch64-apple-darwin.tar.gz"
+      sha256 "02455a5028b7943585f22a351cd32c0159383761687cfb8d29ae26ce95ff3e37"
     else
-      url "https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.2/cargo-llvm-cov-x86_64-apple-darwin.tar.gz"
-      sha256 "07dbf196c2ad47ca6b30af993c19a6f487989c4986dc963d347d256bf814acd5"
+      url "https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.3/cargo-llvm-cov-x86_64-apple-darwin.tar.gz"
+      sha256 "ad38ea2b3697ef4783b4920e0395d00b89a64b1399eb8d82da7b125442eb8e1d"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.2/cargo-llvm-cov-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "dab1bfd1f25f7fcd3d6fc6abf9d71b40217a7a103e1da88c1a23111960aa4a40"
+      url "https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.3/cargo-llvm-cov-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "564daf6502bcc503d8ed015cc6d072a88bc27440501ce8e36052359fe48a4b63"
     else
-      url "https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.2/cargo-llvm-cov-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8d863ab2df1fb53d4f41052b3fa4627ac003d00c46a6388ce037d17472c504ef"
+      url "https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.3/cargo-llvm-cov-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e330b8010a981bb5114dc9b00321bf214c24f9c5e46f0668e417b00474e8e63d"
     end
   end
 
