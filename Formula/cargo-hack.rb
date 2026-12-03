@@ -4,25 +4,25 @@
 class CargoHack < Formula
   desc "Cargo subcommand for testing and continuous integration"
   homepage "https://github.com/taiki-e/cargo-hack"
-  # version "0.6.46"
+  # version "0.6.47"
   license any_of: ["Apache-2.0", "MIT"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.46/cargo-hack-aarch64-apple-darwin.tar.gz"
-      sha256 "9ad9fae78158671df8161b1803bb6b9f6a8b0081adc70a5c2bb91dff5ec4044d"
+      url "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-aarch64-apple-darwin.tar.gz"
+      sha256 "d8f8808ceb263cf715ce2f957809604f1517ad633d5753592f55f44d03cd60f0"
     else
-      url "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.46/cargo-hack-x86_64-apple-darwin.tar.gz"
-      sha256 "d59a46947429dfa58e1c2f9b644e878580f85c3001b0f26854eeaa9da5b00fc4"
+      url "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-x86_64-apple-darwin.tar.gz"
+      sha256 "652b93b6f053ddb559ed5696d5ff981550a00fb9a94a7031366093576b76dc13"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.46/cargo-hack-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2d6f3b8f73c53214195255a89a3dfd91520ad35254c7621fd5e9254e5751625d"
+      url "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "de7dccca41695f1bdfecc7a1f2dc2840abd6035c6fad3a6eb9e87f489737f2c0"
     else
-      url "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.46/cargo-hack-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "82875b396319288894d4c213389a107039756e37f0f7eb299ed15f5d4ad269cf"
+      url "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9381f6449ed0d331e1089aed2a171a16368631b4c91340f3426b0e648bfd0892"
     end
   end
 
