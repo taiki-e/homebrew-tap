@@ -4,25 +4,25 @@
 class CargoMinimalVersions < Formula
   desc "Cargo subcommand for proper use of -Z minimal-versions"
   homepage "https://github.com/taiki-e/cargo-minimal-versions"
-  # version "0.1.39"
+  # version "0.1.40"
   license any_of: ["Apache-2.0", "MIT"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/taiki-e/cargo-minimal-versions/releases/download/v0.1.39/cargo-minimal-versions-aarch64-apple-darwin.tar.gz"
-      sha256 "6b9d18a773613d3f5a67f137c1066b1e96c2c637a334d784b1fdc17e43fbde0c"
+      url "https://github.com/taiki-e/cargo-minimal-versions/releases/download/v0.1.40/cargo-minimal-versions-aarch64-apple-darwin.tar.gz"
+      sha256 "f05945f9bd8e07562af79335dfdd78cf1d174d708cde0094c731217407b94a89"
     else
-      url "https://github.com/taiki-e/cargo-minimal-versions/releases/download/v0.1.39/cargo-minimal-versions-x86_64-apple-darwin.tar.gz"
-      sha256 "7a75b78335706a87e29e226b471aab927910548cc4aac2e2eae9a933e5daf139"
+      url "https://github.com/taiki-e/cargo-minimal-versions/releases/download/v0.1.40/cargo-minimal-versions-x86_64-apple-darwin.tar.gz"
+      sha256 "0183112a6bc871d9770486c7cfacb3b22650821420c409fa1c1b1f7a85e774cb"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/taiki-e/cargo-minimal-versions/releases/download/v0.1.39/cargo-minimal-versions-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "389cc1bf6be43d5cbe12d289e68319276639861fe95195578571f2c8d430411d"
+      url "https://github.com/taiki-e/cargo-minimal-versions/releases/download/v0.1.40/cargo-minimal-versions-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "84d902367aa67d12c0d88b99a7f75035787270030787b73c01d579623eb7f700"
     else
-      url "https://github.com/taiki-e/cargo-minimal-versions/releases/download/v0.1.39/cargo-minimal-versions-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "185f79ddcf6fc7ef55419353f75ffca325df303d5917a84453669e3b8e2cab2c"
+      url "https://github.com/taiki-e/cargo-minimal-versions/releases/download/v0.1.40/cargo-minimal-versions-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3edfea1cdf43e43945835d35cb6deed8f8ce062983553ade25756c5f29109fe7"
     end
   end
 
