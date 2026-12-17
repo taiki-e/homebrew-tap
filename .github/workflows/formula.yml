@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   formula:
-    uses: taiki-e/github-actions/.github/workflows/gen.yml@64535e607ea2bc43571fe978adaf5dbe191a1926 # 2026.11.26
+    uses: taiki-e/github-actions/.github/workflows/gen.yml@9e77d7572c2db18432be076a61194ff369d781f4 # 2026.12.9
     permissions:
       contents: write # for creating branch for pr
       pull-requests: read # for gh pr list
